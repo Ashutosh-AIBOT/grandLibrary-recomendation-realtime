@@ -1,0 +1,28 @@
+import logging
+import os
+from datetime import datetime
+
+
+# Creating logs directory to store log in files
+# This file is in books_recommender/logger/log.py -> root is 2 levels up
+ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+LOG_DIR = os.path.join(ROOT_DIR, "logs")
+
+# Creating LOG_DIR if it does not exists.
+os.makedirs(LOG_DIR, exist_ok=True)
+
+
+# Creating file name for log file based on current timestamp
+CURRENT_TIME_STAMP = f"{datetime.now().strftime('%Y-%m-%d-%H-%M-%S')}"
+file_name = f"log_{CURRENT_TIME_STAMP}.log"
+
+# Creating file path for projects.
+log_file_path = os.path.join(LOG_DIR, file_name)
+
+
+# Set logging level to INFO to avoid excessive debug messages from libraries like watchdog
+# format: [%(asctime)s] %(name)s - %(levelname)s - %(message)s
+logging.basicConfig(filename=log_file_path,
+                    filemode='w',
+                    format='[%(asctime)s] %(name)s - %(levelname)s - %(message)s',
+                    level=logging.INFO)

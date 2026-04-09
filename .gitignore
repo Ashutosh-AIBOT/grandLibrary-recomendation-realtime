@@ -1,0 +1,9 @@
+venv/
+.env
+logs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+books_recommender.egg-info/
+dist/
+build/

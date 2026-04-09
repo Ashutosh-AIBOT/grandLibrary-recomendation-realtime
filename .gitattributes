@@ -1,0 +1,12 @@
+# Track Large Data Files
+notebook/*.csv filter=lfs diff=lfs merge=lfs -text
+artifacts/dataset/ingested/*.csv filter=lfs diff=lfs merge=lfs -text
+# Track Binary Model Files
+*.pkl filter=lfs diff=lfs merge=lfs -text
+artifacts/serialized_objects/*.pkl filter=lfs diff=lfs merge=lfs -text
+artifacts/trained_model/*.pkl filter=lfs diff=lfs merge=lfs -text
+templates/*.pkl filter=lfs diff=lfs merge=lfs -text
+*.csv filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.so.* filter=lfs diff=lfs merge=lfs -text
+*.json filter=lfs diff=lfs merge=lfs -text
