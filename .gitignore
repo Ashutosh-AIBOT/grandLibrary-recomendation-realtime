@@ -1,5 +1,4 @@
 venv/
-.env
 logs/
 __pycache__/
 *.pyc
@@ -7,3 +6,5 @@ __pycache__/
 books_recommender.egg-info/
 dist/
 build/
+config.bat
+node_modules
